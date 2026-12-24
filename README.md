@@ -14,6 +14,9 @@ The list of my HowTos in the XDA Forums can be found using these searches:
 
 [https://xdaforums.com/search/71436794/?q=%5BGUIDE%5D&t=post&c[title_only]=1&c[users]=bnsmb&o=relevance](https://xdaforums.com/search/71436794/?q=%5BGUIDE%5D&t=post&c[title_only]=1&c[users]=bnsmb&o=relevance)
 
+A Magisk Module with the scripts is available in my repository with Magisk Modules:
+
+https://github.com/bnsmb/magisk-modules
 
 # Scripts
 
